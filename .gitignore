@@ -1,0 +1,29 @@
+# Data (too large for git)
+data/
+
+# Trained models
+models/*.pth
+models/*.pt
+
+# Generated results
+results/predictions/
+results/metrics/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
