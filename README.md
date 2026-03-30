@@ -20,9 +20,6 @@ Unlike anomaly detection (which flags an image as defective), semantic
 segmentation identifies *where* each defect is and *what type* it is, enabling
 targeted corrective action.
 
-This connects directly to my work at Kyocera Fineceramics, where automated
-inspection of binder-jetted ceramic parts is an active R&D direction.
-
 ---
 
 ## Results
@@ -203,20 +200,6 @@ be validated before applying to real data.
 
 See [data/README.md](data/README.md) for instructions on using the LPBF
 defect segmentation dataset.
-
----
-
-## Background
-
-This project was built as part of a broader interest in applying computer
-vision to manufacturing quality control. I currently work as an R&D engineer
-at Kyocera Fineceramics, where automated inspection of ceramic binder-jetted
-parts is an active area of development.
-
-The step from anomaly detection (image-level flag) to semantic segmentation
-(pixel-level defect type map) is exactly the step needed to enable closed-loop
-process control: knowing *where* a defect is and *what type* it is allows the
-system to adjust laser parameters in the next layer.
 
 ---
 
